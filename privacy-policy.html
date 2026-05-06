@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI伴学 - 隐私政策</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      background: #f8f9ff;
+      color: #1a1b2e;
+      line-height: 1.8;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 2px 12px rgba(99,102,241,0.06);
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #1a1b2e;
+    }
+    .subtitle {
+      font-size: 13px;
+      color: #9ca3af;
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-top: 28px;
+      margin-bottom: 12px;
+      color: #374151;
+    }
+    p {
+      font-size: 14px;
+      color: #4b5563;
+      margin-bottom: 12px;
+    }
+    ul {
+      margin-left: 20px;
+      margin-bottom: 16px;
+    }
+    li {
+      font-size: 14px;
+      color: #4b5563;
+      margin-bottom: 8px;
+    }
+    .highlight {
+      background: #f0f1ff;
+      border-left: 3px solid #6366f1;
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+    }
+    .highlight p {
+      margin: 0;
+      font-size: 13px;
+    }
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #e5e7f0;
+      font-size: 12px;
+      color: #9ca3af;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>AI伴学 隐私政策</h1>
+    <div class="subtitle">最后更新日期：2026年5月6日</div>
+
+    <p>AI伴学（以下简称"本扩展"）高度重视用户的隐私保护。本隐私政策旨在向您说明本扩展如何收集、使用和保护您的个人信息。</p>
+
+    <div class="highlight">
+      <p><strong>核心原则：所有数据仅存储在您的本地浏览器中，我们不会收集、上传或存储任何用户数据到远程服务器。</strong></p>
+    </div>
+
+    <h2>1. 我们收集的信息</h2>
+    <p>本扩展在运行过程中可能涉及以下数据：</p>
+    <ul>
+      <li><strong>API Key：</strong>您在大模型配置中填写的第三方 AI 服务 API Key（如 OpenAI、通义千问、Kimi 等）</li>
+      <li><strong>截图内容：</strong>您在慕课页面点击截图按钮时捕获的网页截图</li>
+      <li><strong>对话记录：</strong>您与 AI 的问答对话历史</li>
+      <li><strong>扩展设置：</strong>包括模型配置、按钮透明度、位置偏好等</li>
+    </ul>
+
+    <h2>2. 数据存储方式</h2>
+    <p>上述所有数据均通过浏览器的 <code>chrome.storage.local</code> API 存储在您的<strong>本地设备</strong>上：</p>
+    <ul>
+      <li>数据不会上传到任何远程服务器</li>
+      <li>数据不会与其他用户或第三方共享</li>
+      <li>卸载扩展后，相关数据将被浏览器自动清除</li>
+    </ul>
+
+    <h2>3. 第三方服务</h2>
+    <p>本扩展本身不收集数据，但会将您的截图和问题发送到您配置的第三方 AI 服务提供商（如 OpenAI、通义千问、Kimi 等）进行分析。这些服务有其独立的隐私政策，建议您查阅相关提供商的隐私条款。</p>
+
+    <h2>4. 权限说明</h2>
+    <p>本扩展申请以下权限，仅用于实现核心功能：</p>
+    <ul>
+      <li><strong>activeTab：</strong>用于截取当前慕课页面截图</li>
+      <li><strong>scripting：</strong>用于在慕课页面注入悬浮按钮和侧边面板</li>
+      <li><strong>storage：</strong>用于在本地保存您的模型配置和设置</li>
+    </ul>
+
+    <h2>5. 联系我们</h2>
+    <p>如果您对本隐私政策有任何疑问或建议，请通过以下方式联系我们：</p>
+    <ul>
+      <li>邮箱：1061664577@qq.com</li>
+    </ul>
+
+    <div class="footer">
+      AI伴学团队 © 2026
+    </div>
+  </div>
+</body>
+</html>
